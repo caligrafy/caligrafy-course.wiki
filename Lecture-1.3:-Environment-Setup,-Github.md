@@ -88,6 +88,7 @@ sudo mv composer.phar composer
 
 4. Type `composer` in the command line. The output should show you the version that of the installed composer. 
 
+<br/>
 
 # Github
 
