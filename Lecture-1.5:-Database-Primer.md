@@ -43,5 +43,6 @@ We curated a list of the typical SQL statements that we will be using in this co
 - [Deleting records](https://www.w3schools.com/php/php_mysql_delete.asp)
 - [Editing records](https://www.w3schools.com/php/php_mysql_update.asp)
 
-
+## Resources
+- [W3schools MySQL](https://www.w3schools.com/php/php_mysql_intro.asp)
 
