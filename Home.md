@@ -11,8 +11,8 @@ This is an outstanding course that will empower you to build progressive web and
     > + [Lecture 1: Welcome to the course](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-1.1:-Welcome-to-the-course)
     > + [Lecture 2: Command Line, Git](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-1.2:-Command-Line,-Git)
     > + [Lecture 3: Environment Setup, Github](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-1.3:-Environment-Setup,-Github)
-    > + [Lecture 4: PHP Primer]()
-    > + [Lecture 5: Database Primer]()
+    > + [Lecture 4: PHP Primer](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-1.4:-PHP-Primer)
+    > + [Lecture 5: Database Primer](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-1.5:-Database-Primer)
 
 2. **Getting Started with Caligrafy**
     > + [Lecture 6: Installation and Basics of the MVC framework]()
