@@ -58,6 +58,36 @@ echo 'This is my first page, and it works!';
 
 <br/>
 
+# Composer
+Composer is a standard packager for applications written in php. It is usually used to help you easily manage the installation and upgrade of third-party open-source applications or libraries that you need to use in your own code. Caligrafy uses several open-source libraries and in order for it to function properly, it relies on composer to automatically download them for you.
+
+## Composer for Mac
+
+1. Open the Command Line
+
+2. From the Command Line, make sure you are in the `/usr/local/bin` folder. This is where you will need to install composer. You might need to create it if it doesn't exist in your system. In order to that, run the command `sudo mkdir -p /usr/local/bin.
+
+3. Once in the `/usr/local/bin` directory, download and install composer by running the following command:
+```bash
+$ curl -sS https://getcomposer.org/installer | sudo php
+```
+
+4. This will install a file `composer.phar`. You need to rename the file `composer` instead. In order to do this, run the following command:
+```php
+sudo mv composer.phar composer
+```
+5. Test it out by simply typing `composer`. You should see an output that shows the version of the installed composer.
+
+## Composer for Windows
+
+1. [Download Composer](https://getcomposer.org/Composer-Setup.exe) and install it.
+
+2. During the installation, you will need to specify the location of the command line PHP. Make sure to specify the XAMPP php path. Typically this path is `C:\xampp\php\php.exe`.
+
+3. Once the installation completed, restart Cmder by closing the window and reopening it.
+
+4. Type `composer` in the command line. The output should show you the version that of the installed composer. 
+
 
 # Github
 
