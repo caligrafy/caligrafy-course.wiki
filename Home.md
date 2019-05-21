@@ -23,7 +23,7 @@ This is an outstanding course that will empower you to build progressive web and
     > + [Lecture 11: Authentication]()
 
 3. **Modern Applications with Caligrafy**
-    > + [Lecture 12: Structure Data and Social Rich Cards]()
+    > + [Lecture 12: Structured Data and Social Rich Cards]()
     > + [Lecture 13: Search Referencing and Analytics]()
     > + [Lecture 14: Payments using credit cards and cryptocurrency]()
     > + [Lecture 15: REST-ful APIs]()
