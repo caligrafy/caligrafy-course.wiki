@@ -13,7 +13,7 @@ In order to deploy a stack on our personal computers, we could decide to downloa
 
 2. Once the installation is complete, open the program and go to `MAMP > Preferences > Web Server` from the menu. Identify where the `Document Root` is. This is where your application should go. You can change it if you want, for as long as you remember what it is.
 
-3. From the same Preferences screen, click on the `Ports` tab and click on the button `Set Web and MySql servers to ports 80 and 3306. This will set the ports for your servers to be the default. By doing so, if you go to your browser, you just need to type `http://localhost` without specifying the port (this implies http://localhost:80).
+3. From the same Preferences screen, click on the `Ports` tab and click on the button `Set Web and MySql servers to ports 80 and 3306`. This will set the ports for your servers to be the default. By doing so, if you go to your browser, you just need to type `http://localhost` without specifying the port (this implies http://localhost:80).
 
 4. **Restart your server** from the main screen. You should see green indicators next to `Apache Server` and `MySQL server`. The `Cloud` indicator is for no use for us in this course.
 
