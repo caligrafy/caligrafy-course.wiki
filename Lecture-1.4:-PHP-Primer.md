@@ -18,8 +18,25 @@ When the browser requests to read a PHP file from the server, the server underst
 
 - The PHP file starts with `<?php` and ends with `?>`. When the PHP file does not contain any client-side languages (HTML, CSS or JS) then closing tag `?>` can be omitted.
 
+## Learning the language
+
+We have provided resources that will help you understand the concepts of the PHP to get you started quickly.
+
+Here is a list of syntax and elements that you need to know for this course:
+- [Variable Declarations](https://www.w3schools.com/php7/php7_variables.asp)
+- [Echo and Print](https://www.w3schools.com/php7/php7_echo_print.asp)
+- [Data Types](https://www.w3schools.com/php7/php7_datatypes.asp)
+- [Operators](https://www.w3schools.com/php7/php7_operators.asp)
+- [Conditionals](https://www.w3schools.com/php7/php7_if_else.asp)
+- [For Loops](https://www.w3schools.com/php7/php7_loop_for.asp)
+- [Function Declaration](https://www.w3schools.com/php7/php7_functions.asp)
+- [Arrays](https://www.w3schools.com/php7/php7_arrays.asp)
+- [PHP Sessions](https://www.w3schools.com/php7/php7_sessions.asp)
+
+
 ## Resources
 
-- [PHP Official Documentation](https://www.php.net/manual/en/langref.php)
 - [W3schools PHP 7 introduction](https://www.w3schools.com/php7/php7_intro.asp)
+- [PHP Official Documentation](https://www.php.net/manual/en/langref.php)
+
 
