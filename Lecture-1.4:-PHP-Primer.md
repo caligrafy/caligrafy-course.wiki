@@ -18,5 +18,8 @@ When the browser requests to read a PHP file from the server, the server underst
 
 - The PHP file starts with `<?php` and ends with `?>`. When the PHP file does not contain any client-side languages (HTML, CSS or JS) then closing tag `?>` can be omitted.
 
+## Resources
 
+- [PHP Official Documentation](https://www.php.net/manual/en/langref.php)
+- [W3schools PHP 7 introduction](https://www.w3schools.com/php7/php7_intro.asp)
 
