@@ -8,7 +8,7 @@ This is an outstanding course that will empower you to build progressive web and
 ## Lectures
 
 1. **Getting Started for Web Development**
-    > + [Lecture 1: Welcome to the course](https://github.com/DoryAzar/caligrafy-course/wiki/Lecture-1:-Welcome-to-the-course)
+    > + [Lecture 1: Welcome to the course](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-1.1:-Welcome-to-the-course)
     > + [Lecture 2: Command Line, Git]()
     > + [Lecture 3: Environment Setup, Github, Composer]()
     > + [Lecture 4: PHP Primer]()
