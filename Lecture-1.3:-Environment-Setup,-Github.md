@@ -73,7 +73,7 @@ $ curl -sS https://getcomposer.org/installer | sudo php
 ```
 
 4. This will install a file `composer.phar`. You need to rename the file `composer` instead. In order to do this, run the following command:
-```php
+```bash
 sudo mv composer.phar composer
 ```
 5. Test it out by simply typing `composer`. You should see an output that shows the version of the installed composer.
