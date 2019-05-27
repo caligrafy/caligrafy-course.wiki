@@ -85,8 +85,6 @@ class Book extends Model {
 ## <a name="modelinterface"></a>Interfacing with the Model
 The `Model` class exists in the context of a `Controller`. In other words, you can interface with a model from within a `Controller`.
 
-> Learn more about `Controllers` [here](https://github.com/DoryAzar/mvc/wiki/8.-Controllers)
-
 ### Instantiating a Model
 In order to instantiate the model that was created in the previous section, it needs to be done from the controller. The `Model` constructor takes a database `table` as an argument. In the absence of such an argument the model is not associated with a table. The association needs to be done at some point but does not need to be done upon instantiation.
 
