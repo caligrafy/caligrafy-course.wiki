@@ -1,3 +1,5 @@
+# Routing
+
 The very first thing that you need to do when building your application is structuring your URIs in a flexible and scalable way that is agnostic of how your application files are structured. This framework does it all for you. What you need to focus your effort on is planning where the URIs should go.
 
 ## <a name='definingroutes'></a>Defining Routes
@@ -48,3 +50,26 @@ Route::get('books', 'BookController@read');
 ```
 This route would call the method `read` from `BookController`.
 Later on, you will learn how to create controllers.
+
+# Requests
+
+The `Request` class provides you with the flexibility to get all the information needed about a request made to your application. The `Request` class exists in the context of a successful route. In other words, if the routing is not successful then there is no easy way to have access to the `Request` class and to leverage its powerful functionalities.
+> Learn more about `Routing` [here](https://github.com/DoryAzar/mvc/wiki/2.-Routing)
+
+## <a name="accessrequest"></a>Accessing the Request
+From the moment a route is successful, the `Request` class is available for use.
++ It can be accessed from the context of any `Class` created in the `/application` folder by invoking a global helper method:
+```php
+request();
+```
++ In the context of a `Controller`, the `Request` is a property of these classes:
+```php
+use Caligrafy\Controller;
+
+class BookController extends Controller {
+   public function test()
+   {
+       dump($this->request); // will return the entire request object
+   }
+}
+```
