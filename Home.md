@@ -20,7 +20,7 @@ This is an outstanding course that will empower you to build progressive web and
     > + [Lecture 8: Database, Models and Relationships](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-1.8:-Database,-Models-and-Relationships)
     > + [Lecture 9: Views and HTML Template Engines](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-1.9:-Views-and-HTML-Template-Engines)
     > + [Lecture 10: Forms and Validation](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-2.1:-Forms-and-Validation)
-    > + [Lecture 11: Authentication]()
+    > + [Lecture 11: Authentication](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-2.2:-Authentication)
 
 3. **Modern Applications with Caligrafy**
     > + [Lecture 12: Structured Data and Social Rich Cards]()
