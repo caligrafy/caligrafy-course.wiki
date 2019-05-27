@@ -139,8 +139,9 @@ Frameworks are meant to help organize and structure code. Some frameworks impose
 
 Our framework provides the flexibility to create a controller that is independent of a model and it allows changing its context at any point using the `associate` method that takes a `Model` and a database `table name` arguments and returns a `Controller`:
 
-`public function associate(Model $model, String $tablename);`
-
+```php
+public function associate(Model $model, String $tablename);`
+```
 Let's consider the books example again. Assume you have a `Book` and a `Publisher` models in an online library system. In a model-constrained framework, if you need to allow the users to make changes to the `Publisher` model, you will need to have a dedicated `PublisherController`. 
 
 In this framework, you could change the context in methods or even within the same method: 
