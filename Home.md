@@ -18,7 +18,7 @@ This is an outstanding course that will empower you to build progressive web and
     > + [Lecture 6: Installation and Basics of the MVC framework](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-1.6:-Installation-and-Basics-of-the-MVC-framework)
     > + [Lecture 7: Routing, Requests and Controllers](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-1.7:-Routing,-Requests-and-Controllers)
     > + [Lecture 8: Database, Models and Relationships](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-1.8:-Database,-Models-and-Relationships)
-    > + [Lecture 9: Views and HTML Template Engines]()
+    > + [Lecture 9: Views and HTML Template Engines](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-1.9:-Views-and-HTML-Template-Engines)
     > + [Lecture 10: Forms and Validation]()
     > + [Lecture 11: Authentication]()
 
