@@ -344,19 +344,3 @@ public function belongsTo($modelName, $joinedTableName, $foreignKey = null, $loc
 public function belongsToMany($modelName, $joinedTableName, $foreignKeyLocal = null, $foreignKeyJoin = null)
 
 ```
-## <a name="methods"></a>Model Methods
-The core `Model` class comes prepackaged with a set of properties and methods that help establish the relationships and interfacing with joined tables.
-```php
-// One-to-One relationship 
-public function hasOne($modelName, $joinedTableName, $foreignKey = null, $localKey = null)
-
-// One-to-Many relationship
-public function hasMany($modelName, $joinedTableName, $foreignKey = null, $localKey = null)
-public function belongsTo($modelName, $joinedTableName, $foreignKey = null, $localKey = null)
-
-// Many-to-Many relationship in both directions
-public function belongsToMany($modelName, $joinedTableName, $foreignKeyLocal = null, $foreignKeyJoin = null)
-public function attach($joinedTableName, $id) // attaches an ID to a joined many-to-many table
-public function detach($joinedTableName, $id) // detaches and ID from a joined many-to-many table 
-
-```
