@@ -53,7 +53,8 @@ CREATE TABLE IF NOT EXISTS `books` (
 <br /><br />
 > Learn more about creating MySQL relational databases [here](https://www.mysql.com/)
 
-## <a name='modelfundamentals'></a>Model Fundamentals
+# Models
+
 The `Model` is the entity that interfaces directly with the database tables.
 Every table from your database that represents an object or an entity in your application that a user could act on needs to have a `Model` in the framework. For example, the table `books` needs to be represented by a `Book` Model in the framework. This framework dictates some conventions around the naming of the primary and foreign keys.
 > Learn more about naming conventions [here](https://github.com/DoryAzar/mvc/wiki/1.-Getting-Started#frameworkfundamentals)
@@ -143,14 +144,6 @@ public function belongsToMany($modelName, $joinedTableName, $foreignKeyLocal = n
 
 In relational databases, tables are related to one another. There are several types of relationships that can be defined. This framework makes it easy to define and use relationships without having to write extensive code.
 There are 3 types of relationships defined in this framework: `One-to-One`, `One-to-Many` and `Many-to-Many`.
-
-<br/>
-
-> #### ![](https://github.com/DoryAzar/mvc/blob/master/public/images/resources/play.png) [Relationships](https://www.youtube.com/watch?v=o6knV88iCkw&list=PLsJG81fLk3_UNfTuqjCbcz1S_xbram35e)
->
-> In this video, we will learn how to define one-to-one, one-to-many and many-to-many relationships among models in Caligrafy.
-
-<br/>
 
 ## <a name="onetoone"></a>One-To-One Relationship
 
