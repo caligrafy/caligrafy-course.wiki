@@ -193,4 +193,6 @@ class MyController extends Controller {
 
 + From the moment a `Controller` is a created as previously described, powerful built-in methods and properties are provided out of the box.
 
+> Learn more about `Controller Methods and Properties` [here](https://github.com/DoryAzar/caligrafy/wiki/8.-Controllers)
+
 
