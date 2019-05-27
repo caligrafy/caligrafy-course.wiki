@@ -1,5 +1,3 @@
-# Views
-
 Views are the front-end layer of your application. This is what gets displayed on the screen for your users.
 In an MVC structure, the `View` interfaces with the `Controller` and the `Controller` determines what gets displayed to the `View`.
 
@@ -124,3 +122,5 @@ class HelloController extends Controller {
 <br /><br />
 > The use of the `View` in this framework is very straightforward. Most of the effort should be in understanding the syntax of the `Pug` language.It is a simple language to pick up especially if you are familiar with HTML. 
 > Learn Pug and Phug [here](https://www.phug-lang.com/#language-reference)
+
+<br /><br />
