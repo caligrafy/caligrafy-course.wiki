@@ -3,7 +3,7 @@ For any application today to be searchable through search engines like Google fo
 ## Metadata
 Having adequate metadata and structured data is key for search engines to know more about the content of your pages. Caligrafy comes prepackaged with methods and view modules that could help you achieve that easily.
 
-> Learn more about `Metadata Definition` [here]()
+> Learn more about `Metadata Definition` [here](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-2.3:-Structured-Data-and-Social-Rich-Cards)
 
 ## Keywords
 The most basic metadata that your pages need to have are `keywords`. Search engine algorithms rely on the `keywords` metadata to ultimately display your pages in the appropriate context.
