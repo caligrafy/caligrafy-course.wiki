@@ -56,6 +56,3 @@ class MyController extends Controller {
 }
 
 ```
-
-<br /><br />
-**This the end of the documentation and the beginning of your journey!**
