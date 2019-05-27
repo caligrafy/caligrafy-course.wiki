@@ -7,7 +7,6 @@ This framework is agnostic and does not engage in creating databases and databas
 In order to start using the database, you need to to activate it. The `.env` file is where the database credentials need to be entered. Note that the `DB_ACTIVATE` variable in the `.env` file needs to be set to true to activate the connection.
 
 ```php
-
 DB_ACTIVATE=true
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
