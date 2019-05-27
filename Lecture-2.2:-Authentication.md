@@ -1,8 +1,18 @@
 Authentication is key to any transactional web application. This framework provides a quick and easy way to have a basic authentication into your application by providing the necessary models, views and controllers readily available.
 
 ## Activating the Database
-In order to use authentication, the Database needs to be activated. 
-> [Learn more about Database Activation](https://github.com/DoryAzar/caligrafy/wiki/4.-Models)
+In order to start using the database, you need to to activate it. The `.env` file is where the database credentials need to be entered. Note that the `DB_ACTIVATE` variable in the `.env` file needs to be set to true to activate the connection.
+
+```php
+DB_ACTIVATE=true
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=your-db-name
+DB_USERNAME=your-db-username
+DB_PASSWORD=your-db-password
+
+```
 
 ## Routing
 In order to activate authentication, the following line should be **uncommented** from `/application/config/routing/web.php`:
