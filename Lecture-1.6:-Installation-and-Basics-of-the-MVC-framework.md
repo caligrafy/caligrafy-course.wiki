@@ -53,14 +53,6 @@ To create a virtual host to point to the framework:
 
 ```
 
-<br/>
-
-> #### ![](https://github.com/DoryAzar/mvc/blob/master/public/images/resources/play.png) [Installing Caligrafy](https://www.youtube.com/watch?v=dHthoiExPPk&list=PLsJG81fLk3_UNfTuqjCbcz1S_xbram35e)
->
-> This video explains how to install Caligrafy in different environments and it goes through a brief summary how the framework is structured
-
-<br/>
-
 ## <a name="architecture">MVC Framework
 
 This framework is based on an Model-View-Controller architecture that separates the concerns between back-end and front-end.
