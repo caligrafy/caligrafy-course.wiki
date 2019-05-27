@@ -26,7 +26,7 @@ This is an outstanding course that will empower you to build progressive web and
     > + [Lecture 12: Structured Data and Social Rich Cards](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-2.3:-Structured-Data-and-Social-Rich-Cards)
     > + [Lecture 13: Search Referencing and Analytics](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-2.4:-Search-Referencing-and-Analytics)
     > + [Lecture 14: Payments using credit cards and cryptocurrency](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-2.5:-Payments-using-credit-cards-and-cryptocurrency)
-    > + [Lecture 15: REST-ful APIs]()
+    > + [Lecture 15: REST-ful APIs](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-2.6:-REST-ful-APIs)
     > + [Lecture 16: Progress Web Applications]()
 
 4. **Wrap Up**
