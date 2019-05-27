@@ -54,7 +54,6 @@ Later on, you will learn how to create controllers.
 # Requests
 
 The `Request` class provides you with the flexibility to get all the information needed about a request made to your application. The `Request` class exists in the context of a successful route. In other words, if the routing is not successful then there is no easy way to have access to the `Request` class and to leverage its powerful functionalities.
-> Learn more about `Routing` [here](https://github.com/DoryAzar/mvc/wiki/2.-Routing)
 
 ## <a name="accessrequest"></a>Accessing the Request
 From the moment a route is successful, the `Request` class is available for use.
@@ -73,3 +72,5 @@ class BookController extends Controller {
    }
 }
 ```
+
+> Learn more about `Requests` [here](https://github.com/DoryAzar/caligrafy/wiki/3.-Request)
