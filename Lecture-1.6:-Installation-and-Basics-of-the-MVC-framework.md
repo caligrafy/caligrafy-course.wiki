@@ -39,7 +39,7 @@ To create a virtual host to point to the framework:
 <VirtualHost *:80>
     ServerName <example.loc>
     DocumentRoot "<path-to-server-root>/caligrafy"
-    <Directory "/var/www/html/portfolio">
+    <Directory "<path-to-server-root>/caligrafy">
        Options FollowSymLinks
        AllowOverride All
        Require all granted
