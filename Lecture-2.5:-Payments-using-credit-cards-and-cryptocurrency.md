@@ -178,4 +178,6 @@ This framework provides several methods to interface with the Coinbase Commerce 
 public function createTransaction($amount, $currency, $charge, $metadata = array(), $redirectUrl = '', $cancelUrl = '')
 public function cancelTransaction($id)
 public function getCharges()
+public function getCharge($chargeId) // retrieves the charge by id
+public function getChargeStatus($chargeId) // Gets the latest status on the charge
 ```
