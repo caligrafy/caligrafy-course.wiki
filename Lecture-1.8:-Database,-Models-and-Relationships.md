@@ -231,7 +231,7 @@ class User extends Model {
 }
 ```
 ### Inverse Relationship
-In the `Account` model, the account belongs to one `User`. You will need to define a `belongsTo` relationship.
+In the `Account` model, the account belongs to one `User`. You will need to define a `hasOne` or a `belongsTo` relationship.
 ```php
 use Caligrafy\Model;
 
