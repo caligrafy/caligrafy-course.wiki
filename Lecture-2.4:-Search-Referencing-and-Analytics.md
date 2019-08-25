@@ -44,7 +44,7 @@ If you want to connect your application with Google Analytics to get more insigh
 
 1- Add the Google Analytics ID in the `.env` file
 
-2- For Google Analytics to work, your application needs to be on a production server. In the `.env`, the APP_ENV must be set to `production`, otherwise the analytics snippet code will not be included. 
+> For Google Analytics to work, your application needs to be on a production server. In the `.env`, the APP_ENV must be set to `production`, otherwise the analytics snippet code will not be included. 
 
 3- Activate analytics for the pages that you want to track by sending the activation to the view
 ```php
