@@ -90,6 +90,8 @@ Most of the concepts that we covered thus far - `Routing`, `Request`, `Models`, 
 
 + All the controllers that you create should extend the `Controller` class
 ```php
+use Caligrafy\Controller;
+
 class BookController extends Controller {
     // your code goes here
 }
@@ -97,6 +99,8 @@ class BookController extends Controller {
 
 + The controllers that you create need to have at the very least, an `index` method. The `index` method gets called by default when no method is specified in the `Route`.
 ```php
+use Caligrafy\Controller;
+
 class BookController extends Controller {
     // index method
     public function index()
@@ -107,6 +111,8 @@ class BookController extends Controller {
 ```
 + Controllers usually cover all the actions that can be taken on the `Model` that it controls. It is therefore common to have several other methods within a controller.
 ```php
+use Caligrafy\Controller;
+
 class BookController extends Controller {
     // index method
     public function index()
@@ -146,6 +152,7 @@ Let's consider the books example again. Assume you have a `Book` and a `Publishe
 
 In this framework, you could change the context in methods or even within the same method: 
 ```php
+use Caligrafy\Controller;
 
 class MyController extends Controller {
 
@@ -173,6 +180,8 @@ class MyController extends Controller {
 
 + Despite the fact that there is no prescriptive way on how to organize the logic within a method, we recommend the following logical structure:
 ```php
+use Caligrafy\Controller;
+
 class MyController extends Controller {
    
     public function myMethod()
