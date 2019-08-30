@@ -1,6 +1,25 @@
+> ## Requirements
+> + PHP > 7.0
+> + A server already installed locally
+> + MySql > 5.6
+
+<br/>
+
+> #### ![](https://github.com/DoryAzar/mvc/blob/master/public/images/resources/play.png) [Introduction to Caligrafy](https://www.youtube.com/watch?v=Dsc_5E121Hg&list=PLsJG81fLk3_UNfTuqjCbcz1S_xbram35e)
+>
+> In this video we introduce you to the Caligrafy framework and to the different components that are used in it.
+
+<br/>
+
+> ## Join the Caligrafy Community
+> There are several ways for you to interact with the Caligrafy community
+> + **github:** You can always use github to stay up to date with the roadmap of Caligrafy, to post issues and to track when feature requests and issues are done
+> + **slack:** Joining our slack group is a great way to exchange with other members of the community, to get help on using the framework and to discuss any issues or features.
+[Join our slack community](https://join.slack.com/t/caligrafy/shared_invite/enQtNzI4MDY2OTA4MTgzLTI2NDc2NTVmMDNlMWQ5YWYxN2RjZTkwZjdiNjM5ZTg3NjQ2YWYyMzRmZDgzNWE0Nzc4YjQyODM2NDNkNjQ2OTU)
+> + **facebook Caligrafy Group:** Joining our Caligrafy group on facebook gives you more ways to interact with the community and to share success stories. [Join our facebook group](https://www.facebook.com/groups/caligrafy/)
+
 ## Installation
-+ Go to the [Caligrafy github page](https://github.com/DoryAzar/caligrafy) to download the code
-+ Pull the code from github 
++ Pull the code from github
 + create a .env file by copying the example `cp .env.example .env`
 + Change the values in .env file to match your local or production server settings
 + run `composer install` to get all the dependencies needed
@@ -33,7 +52,7 @@ class MyModel extends Model {
 ```
 
 ### Virtual Hosts
-To create a virtual host to point to the framework:
+Creating a virtual host is optional. Caligrafy does not need the creation of virtual hosts to operate. To create a virtual host to point to the framework:
 + Locate the `httpd-vhosts.conf` of your apache server. Usually it is located in `/apache2/extra`
 + Add a virtual host:
 ```
@@ -53,6 +72,22 @@ To create a virtual host to point to the framework:
 127.0.0.1       example.loc
 
 ```
+
+### Caligrafer
+Caligrafer is a command line tool that comes with Caligrafy to help you generate keys for your application and its corresponding API. Using Caligrafer is optional. Caligrafer comes prepackaged with the following commands:
++ **Generate Keys:** Generate keys will generate an APP_KEY and an API_KEY that you can add to the ```.env``` file you created before.
+You can run ```php caligrafer.php generatekeys``` from the Caligrafy root. 
+
++ **Generate API key:** Generate a new unique API key every single time that you can distribute to third-parties.
+You can run ```php caligrafer.php generateapikey``` from the Caligrafy root.
+
+<br/>
+
+> #### ![](https://github.com/DoryAzar/mvc/blob/master/public/images/resources/play.png) [Installing Caligrafy](https://www.youtube.com/watch?v=dHthoiExPPk&list=PLsJG81fLk3_UNfTuqjCbcz1S_xbram35e)
+>
+> This video explains how to install Caligrafy in different environments and it goes through a brief summary how the framework is structured
+
+<br/>
 
 ## <a name="architecture">MVC Framework
 
@@ -104,3 +139,8 @@ There are 5 main folders in the structure that you should be aware of:
 3. **`/public`**: This is where your application client-side code should go. All your scripts, stylesheets and any other resource that needs to be publicly accessible will reside in this folder. For example, any javascript or css that you need to reference from your Views (residing in application) will need to be in the public folder. Similarly, if your application supports uploading files, all uploaded files will live in the `/public/uploads` folder.
 4. **`/tests`**: This is the folder that you could use for unit testing. Any test logic that you need to create will reside in this folder.
 5. **`/vendor`**: The vendor folder contains all the third-party libraries that this framework depends on.
+
+
+<br/><br/>
+
+> [Next Section: Learn about Routes](https://github.com/DoryAzar/mvc/wiki/2.-Routing)
