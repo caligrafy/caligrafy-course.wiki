@@ -1,4 +1,3 @@
-## <a name="restapi"></a>REST API
 A REST API or more appropriately, a RESTful API uses the fundamentals of a REST (Representational State Transfer) communication protocol to break down a `transaction` received through HTTP and translate them into small modules that your application can make sense of and act on.
 
 RESTful APIs take advantage of HTTP methodologies. They use `GET` to retrieve data. They use `POST` to create a resource. They use `DELETE` to delete a resource. They use `PUT` to update a resource.
