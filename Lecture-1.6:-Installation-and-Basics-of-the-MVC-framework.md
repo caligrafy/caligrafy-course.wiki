@@ -139,8 +139,3 @@ There are 5 main folders in the structure that you should be aware of:
 3. **`/public`**: This is where your application client-side code should go. All your scripts, stylesheets and any other resource that needs to be publicly accessible will reside in this folder. For example, any javascript or css that you need to reference from your Views (residing in application) will need to be in the public folder. Similarly, if your application supports uploading files, all uploaded files will live in the `/public/uploads` folder.
 4. **`/tests`**: This is the folder that you could use for unit testing. Any test logic that you need to create will reside in this folder.
 5. **`/vendor`**: The vendor folder contains all the third-party libraries that this framework depends on.
-
-
-<br/><br/>
-
-> [Next Section: Learn about Routes](https://github.com/DoryAzar/mvc/wiki/2.-Routing)
