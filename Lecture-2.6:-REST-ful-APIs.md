@@ -1,8 +1,27 @@
+## <a name="restapi"></a>REST API
+A REST API or more appropriately, a RESTful API uses the fundamentals of a REST (Representational State Transfer) communication protocol to break down a `transaction` received through HTTP and translate them into small modules that your application can make sense of and act on.
+
+RESTful APIs take advantage of HTTP methodologies. They use `GET` to retrieve data. They use `POST` to create a resource. They use `DELETE` to delete a resource. They use `PUT` to update a resource.
+
+In the `Routing` section, we explained how this framework deeply relies on such a protocol to route a `Request` to a corresponding `Controller` action. It is therefore already built-in and ready to receive API calls using the same routes that your application uses.
+
+### API in 4 steps
 The most effective way to test the API is to use a service like [Postman](https://www.getpostman.com/). Postman is a great tool that allows to create `GET`, `POST`, `PUT` and `DELETE` requests without any extra coding.
 We will use the example of the book application throughout.
 
-1. Let's first create the routes
-In the `/application/config/routing/web.php`, you will need to activate API access and define the routes
+**1. API Authorization:** API access must have be authorized
+The purpose of an API is open up your services for third-parties to use them. There needs to be a way in your RESt-API to provide authorization for access. Caligrafy does this for you in a seamless way. By providing you with the tools to generate API tokens that sign all HTTP requests to your server even if you want your services to be openly accessible to any party.
+
++ Single API key for public use
+Caligrafy provides you with an easy way to generate an APP_KEY and an API_KEY from the terminal using Caligrafer.
+From the terminal, run ```./caligrafer.php generatekeys``` or ```php caligrafer.php generatekeys```. Caligrafer will give you a pair of key/value pairs to put in your ```.env``` file.
+
++ Generate Multiple API keys for distribution
+If you have an APP_KEY and API_KEY already defined in your ```.env``` file or if you created them through Caligrafer, you might need to generate more API_KEY(s) to hand over to third-parties. You can do this with Caligrafer. From the terminal, run ```./caligrafer.php generateapikey``` or ```php caligrafer.php generateapikey```. This will generate a new API_KEY for you to give away.
+
+**2. Enabling API Access:**
+In the `/application/config/routing/web.php`, you will need to activate API access and define the routes. By default the API access is enabled through ```Auth::activateAPI()```. By commenting out the statement, you disable all API accesses.
+
 ```php
 try {
     // Activate the API access
@@ -19,14 +38,12 @@ try {
   // error handling goes here
 }
 ```
-> If you don't want to give API access then you just need to comment out the `Auth::activateAPI()` method
 
-
-2. Create a `books` table in your database and a `Book` model.
+**3.Create a Model:** Create a `books` table in your database and a `Book` model.
 
 > If you need to know more about creating a `Model`, you can read further about it in the respective section of this documentation
 
-3. Create the `BookController`
+**4.Create a Controller:** 
 
 In order to output a result, whether an HTML page or a JSON output, you need to return a `View` from the `Controller`. When you first start your project, you most likely don't have any HTML pages or Pug pages created. You however might want to test your api service. In order to help you achieve that, you can return a view that has a `null` template name. 
 ```php
@@ -78,13 +95,16 @@ In the future, when you have Pug template created, you just replace the `null` w
 
 Several ways can be used to test the API. We recommend using [Postman](https://www.getpostman.com/) as an API client to avoid extra coding.
 
-+ For all requests through `Postman`, you need to do the following:
++ **Headers:** For all requests through `Postman`, you need to do the following:
 In the `Headers` tab, add an 'Accept' key and give it a value 'application/json'. 
 This instructs the server that the client needs a JSON output.
 
-+ For `GET` and `DELETE`, you can test them without any additional settings. All you need to do is enter the respective URI for each.
++ **Authorization:** For all requests, you need to add an `Authorization` header:
+In Postman, you can go to the `Authorization` tab and select `API Key` from the `Type` selector. You will need to enter the `API_KEY` in the `value` field provided.
 
-+ For `POST` you need to provide inputs through the `Body` of the request. There are different ways to do this in Postman
++ **GET and DELETE:** For `GET` and `DELETE`, you can test them without any additional settings. All you need to do is enter the respective URI for each.
+
++ **POST:** For `POST` you need to provide inputs through the `Body` of the request. There are different ways to do this in Postman
     + **Option 1** - In the `Body` tab, select `form-data`: this option allows you to mimic an HTML form that could support both text and files. You need to make sure that all the required inputs for the model are entered appropriately. If your application supports file uploading, then you would probably want to test the API using this option. 
 
          > After you add your `form-data` inputs, verify that in the `Headers` section, you have another key `Content-Type` that got added with value either `multipart/form-data` or `application/json`. If not, you should add it manually.
@@ -98,4 +118,4 @@ Then you could type directly in the body the content you want to send in the des
 
         > After you add your `raw` inputs in a format, verify that in the `Headers` section, you have another key `Content-Type` that got added with value `application/json` (if the format you chose was JSON). 
 
-+ For `PUT`, since our framework spoofs a `POST` method, options 1 and 2 above won't work. Only option 3 could work. If your application supports file uploading, then you should test the API as a `POST` and add a `_method` key in the `Body` that has the value `PUT`. 
++ **PUT:** For `PUT`, since our framework spoofs a `POST` method, options 1 and 2 above won't work. Only option 3 could work. If your application supports file uploading, then you should test the API as a `POST` and add a `_method` key in the `Body` that has the value `PUT`. 
