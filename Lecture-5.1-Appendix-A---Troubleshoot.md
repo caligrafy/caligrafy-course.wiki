@@ -20,8 +20,6 @@ Let's use an example scenario of adding the PHP executable that comes with MAMP 
 
 As of this writing, the latest version of PHP my MAMP came installed with is **php7.2.7**. Navigate to `/Applications/MAMP/bin/php/` to see the version options you have and note the latest; any version >= 7.2 will meet our needs.
 
-<img src='https://s3.amazonaws.com/making-the-internet/sysadmin-php-in-mamp@2x.png' style='max-width:916px;' alt=''>
-
 With this info, you can ascertain the path to a MAMP installed php executable, for example: `/Applications/MAMP/bin/php/php7.2.x/bin` (where x is the latest version *you* have). 
 
 To add this to your PATH config, use Nano and the `sudo` command to open `/etc/paths`:
@@ -35,9 +33,6 @@ At the **top** of `/etc/paths`, add this line (replace the x with your version n
 ```xml
 /Applications/MAMP/bin/php/php7.2.x/bin
 ```
-
-<img src='https://s3.amazonaws.com/making-the-internet/sysadmin-append-to-paths@2x.png' style='max-width:732px;' alt=''>
-
 
 Save your changes (`ctrl` + `x`, then `y`, then *Enter*).
 
