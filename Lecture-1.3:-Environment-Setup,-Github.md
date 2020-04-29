@@ -53,8 +53,43 @@ In order to deploy a stack on our personal computers, we could decide to downloa
 echo 'This is my first page, and it works!';
 ?>
 ```
-
 3. Open a browser, type `http://localhost/myfirstpage.php`
+
+## PHP from command line check
+Some applications (such as Composer) use PHP from the command line, so we want to verify *which* distribution of PHP command line.
+
+You can see info about which php executable command line is using by running the following commands:
+
+```xml
+$ which php
+/Applications/MAMP/bin/php/php7.2.x/bin/php
+```
+
+```xml
+$ php --version
+PHP 7.2.x (cli) (built: Jul 17 2018 11:26:48) ( NTS )
+Copyright (c) 1997-2018 The PHP Group
+Zend Engine v3.2.0, Copyright (c) 1998-2018 Zend Technologies
+```
+
+```xml
+$ php --ini
+Configuration File (php.ini) Path: /Applications/MAMP/bin/php/php7.2.x/conf
+Loaded Configuration File:         /Library/Application Support/appsolute/MAMP PRO/conf/php7.2.x.ini
+Scan for additional .ini files in: (none)
+Additional .ini files parsed:      (none)
+```
+
+This info should reflect an installation of PHP found in `/Applications/MAMP/bin/php/` and at version >= 7.2. 
+
+**If the output you see reflects something different [follow these instructions to update your 
+PATH variable](/command-line/path.md)**
+
+Before continuing confirm that:
+
+1. You can run `php` from the command line.
+2. The command `php` is using the latest PHP executable that comes installed with MAMP.
+
 
 <br/>
 
