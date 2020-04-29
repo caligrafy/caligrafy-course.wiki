@@ -65,10 +65,7 @@ Note that each path in the PATH variable is separated by a semi-colon.
 
 Let's use an example scenario of adding the PHP executable that comes with XAMPP to your PATH. This will make it so that when you run the command `php` from command line, it will use XAMPP's PHP executable.
 
-XAMPP includes a php executable located at `C:\xampp\php\`:
-
-<img src='http://making-the-internet.s3.amazonaws.com/sysadmin-finding-php-in-xampp@2x.png' style='max-width:772px; width:100%' alt='Finding PHP in XAMPP'>
-
+XAMPP includes a php executable located at `C:\xampp\php\`
 ...so that's the path we want to add.
 
 To edit PATH variables in Windows...
@@ -81,13 +78,9 @@ To edit PATH variables in Windows...
 
 4. Then, add a new path and set it to `c:\xampp\php\` to the end (be sure to include the trailing backslash at the end).
 
-Above steps illustrated:
-
-<img src='http://making-the-internet.s3.amazonaws.com/laravel-setting-path-variable-on-windows@2x.png' class='' style='max-width:1714px; width:100%' alt='Editing your PATH in Windows'>
-
 Ok/Save your changes.
 
-Close and restart Cmder. (This step is important! If you don't do this, your changes won't take effect)
+Close and restart Cmder. **(This step is important! If you don't do this, your changes won't take effect)**
 
 Test it out:
 
