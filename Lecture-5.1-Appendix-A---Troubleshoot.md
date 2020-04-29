@@ -12,10 +12,6 @@ To start, use this command to see what your PATH variable is currently set to:
 echo $PATH
 ```
 
-Example output:
-
-<img src='https://s3.amazonaws.com/making-the-internet/sysadmin-example-echo-path@2x.png' style='max-width:660px;' alt=''>
-
 Note that each path in the PATH variable is separated by a colon.
 
 One way to add new paths to your PATH variable is to add them in the `/etc/paths` file.  
