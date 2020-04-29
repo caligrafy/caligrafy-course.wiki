@@ -12,23 +12,24 @@ To start, use this command to see what your PATH variable is currently set to:
 echo $PATH
 ```
 
-We need to add the PHP executable that comes with MAMP to the PATH variable. In order to do that:
+**We need to add the PHP executable that comes with MAMP to the PATH variable. In order to do that:**
+
 1. Get the PHP executable path of MAMP by typing the following in your terminal or by following the MAMP path in the finder:
-```bash
-ls /Applications/MAMP/bin/php/
-```
-Check the listed output. As of this writing, the latest version of PHP my MAMP came installed with is **php7.2.7**. Any version >= 7.2 will meet our needs.
+    ```bash
+    ls /Applications/MAMP/bin/php/
+    ```
+    Check the listed output. As of this writing, the latest version of PHP my MAMP came installed with is **php7.2.7**. Any version >= 7.2 will meet our needs.
 
 2. Change the `paths` file from the terminal by typing the following in the terminal:
-```bash
-sudo nano /etc/paths
-```  
+    ```bash
+    sudo nano /etc/paths
+    ```  
 3. At the **top** of the `/etc/paths` file, add this line (replace the x with your version number)
-```bash
-/Applications/MAMP/bin/php/php7.x.x/bin
-``` 
+    ```bash
+    /Applications/MAMP/bin/php/php7.x.x/bin
+    ``` 
 
-4. Save your changes (`ctrl` + `x`, then `y`, then *Enter*).
+4. Save your changes (`ctrl` + `x`, then `y`, then *Enter*)
 
 5. **Close and restart Terminal.** (This step is important! If you don't do this, your changes won't take effect)
 
