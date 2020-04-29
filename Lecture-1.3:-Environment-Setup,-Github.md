@@ -85,15 +85,10 @@ This info should reflect an installation of PHP found in `/Applications/MAMP/bin
 **If the output you see reflects something different [follow these instructions to update your 
 PATH variable](/command-line/path.md)**
 
-Before continuing confirm that:
-
-1. You can run `php` from the command line.
-2. The command `php` is using the latest PHP executable that comes installed with MAMP.
-
-
 <br/>
 
 # Composer
+
 Composer is a standard packager for applications written in php. It is usually used to help you easily manage the installation and upgrade of third-party open-source applications or libraries that you need to use in your own code. Caligrafy uses several open-source libraries and in order for it to function properly, it relies on composer to automatically download them for you.
 
 ## Composer for Mac
