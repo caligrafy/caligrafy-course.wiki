@@ -33,19 +33,19 @@ echo $PATH
 
 5. **Close and restart Terminal.** (This step is important! If you don't do this, your changes won't take effect)
 
-Test it out and you should see output similar to the following (version # and dates will vary; the key thing is that the version number and path matches the one you configured above):
+6. Test it out and you should see output similar to the following (version # and dates will vary; the key thing is that the version number and path matches the one you configured above):
 
-```bash
-$ which php
-/Applications/MAMP/bin/php/php7.2.x/bin/php
-```
+    ```bash
+    $ which php
+    /Applications/MAMP/bin/php/php7.2.x/bin/php
+    ```
 
-```bash
-$ php -v
-PHP 7.2.x (cli) (built: M  D YYYY HH:MM:SS) ( NTS )
-Copyright (c) 1997-2017 The PHP Group
-Zend Engine v3.1.0, Copyright (c) 1998-2017 Zend Technologies
-```
+    ```bash
+    $ php -v
+    PHP 7.2.x (cli) (built: M  D YYYY HH:MM:SS) ( NTS )
+    Copyright (c) 1997-2017 The PHP Group
+    Zend Engine v3.1.0, Copyright (c) 1998-2017 Zend Technologies
+    ```
 
 
 ## Windows: Edit your PATH
