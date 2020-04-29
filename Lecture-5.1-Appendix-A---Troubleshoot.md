@@ -12,31 +12,25 @@ To start, use this command to see what your PATH variable is currently set to:
 echo $PATH
 ```
 
-Note that each path in the PATH variable is separated by a colon.
-
-One way to add new paths to your PATH variable is to add them in the `/etc/paths` file.  
-
-Let's use an example scenario of adding the PHP executable that comes with MAMP to your PATH. This will make it so that when you run the command `php` from command line, it will use MAMP's PHP executable.
-
-As of this writing, the latest version of PHP my MAMP came installed with is **php7.2.7**. Navigate to `/Applications/MAMP/bin/php/` to see the version options you have and note the latest; any version >= 7.2 will meet our needs.
-
-With this info, you can ascertain the path to a MAMP installed php executable, for example: `/Applications/MAMP/bin/php/php7.2.x/bin` (where x is the latest version *you* have). 
-
-To add this to your PATH config, use Nano and the `sudo` command to open `/etc/paths`:
-
+We need to add the PHP executable that comes with MAMP to the PATH variable. In order to do that:
+1. Get the PHP executable path of MAMP by typing the following in your terminal or by following the MAMP path in the finder:
 ```bash
-$ sudo nano /etc/paths
+ls /Applications/MAMP/bin/php/
 ```
+Check the listed output. As of this writing, the latest version of PHP my MAMP came installed with is **php7.2.7**. Any version >= 7.2 will meet our needs.
 
-At the **top** of `/etc/paths`, add this line (replace the x with your version number)
+2. Change the `paths` file from the terminal by typing the following in the terminal:
+```bash
+sudo nano /etc/paths
+```  
+3. At the **top** of the `/etc/paths` file, add this line (replace the x with your version number)
+```bash
+/Applications/MAMP/bin/php/php7.x.x/bin
+``` 
 
-```xml
-/Applications/MAMP/bin/php/php7.2.x/bin
-```
+4. Save your changes (`ctrl` + `x`, then `y`, then *Enter*).
 
-Save your changes (`ctrl` + `x`, then `y`, then *Enter*).
-
-**Close and restart Terminal.** (This step is important! If you don't do this, your changes won't take effect)
+5. **Close and restart Terminal.** (This step is important! If you don't do this, your changes won't take effect)
 
 Test it out and you should see output similar to the following (version # and dates will vary; the key thing is that the version number and path matches the one you configured above):
 
