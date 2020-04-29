@@ -83,7 +83,7 @@ Additional .ini files parsed:      (none)
 This info should reflect an installation of PHP found in `/Applications/MAMP/bin/php/` and at version >= 7.2. 
 
 **If the output you see reflects something different [follow these instructions to update your 
-PATH variable](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-5.1-Appendix-A---Troubleshoot)**
+PATH variable](https://github.com/caligrafy/caligrafy-course/wiki/Lecture-5.1-Troubleshooting)**
 
 <br/>
 
