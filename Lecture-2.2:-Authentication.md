@@ -24,11 +24,12 @@ In order to activate authentication, the following line should be **uncommented*
 
 Also, this framework comes with a prepackaged set of routes that help illustrate how logging in, registration and logging out work. In order to activate these routes, the following lines should be **uncommented** from `/application/config/routing/web.php`:
 ```php
-// Auth Routes - Uncomment only if AUTHETIFICATION activated above
-//Route::get('/home', 'AuthController');
-//Route::get('/login', function() { return view('Auth/login'); });
+// Auth Routes - Uncomment only if AUTHENTICATION activated above
+//Route::get('/home', 'AuthController@home');
+//Route::get('/login', 'AuthController');
 //Route::get('/logout', 'AuthController@logout');
-//Route::get('/register', function() { return view('Auth/register'); });
+//Route::get('/notAuthorized', 'AuthController@notAuthorized');
+//Route::get('/register', 'AuthController@registerForm');
 //Route::post('/login', 'AuthController@login');
 //Route::post('/register', 'AuthController@register');
 
