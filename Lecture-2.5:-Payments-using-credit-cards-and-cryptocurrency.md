@@ -29,8 +29,9 @@ Stripe provides test credit cards to test the payment gateway on a development m
 + **expiry month:** `any month`
 + **CVC:** `any combination of 3 or 4 numbers`
 
-## Creating a Payment
-Creating a payment in this framework is quick and easy. The payment can be handled from the context of a `Controller`. To illustrate this, let's assume that we created a `view` that has a form containing the `card number`, the `expiry year`, the `expiry month` and the `CVC`. 
+## Method 1: Simple card payment without authorization flows
+Creating a payment for cards not requiring secure authorization flows by the issuer is quick and easy. The payment can be handled from the context of a `Controller`. To illustrate this, let's assume that we created a `view` that has a form containing the `card number`, the `expiry year`, the `expiry month` and the `CVC`. 
+> Visit the [Views section](https://github.com/DoryAzar/mvc/wiki/7.-Views) to learn more about creating forms with Pug
 
 In order to process the payment, a payment controller needs to be created to receive the posted card values and  to create a Stripe transaction:
 1. Activate the payment in the `Controller`
@@ -102,10 +103,63 @@ class PaymentController extends Controller {
 
 And that's it, you can verify in the Test Data Dashboard on Stripe that the charge was submitted.
 
-## Payment Methods
-This framework uses one and only one method to execute payments through Stripe. 
+## Method 2: Global payment for all types of cards
+Creating a payment that works for all types of cards globally needs a mechanism that is capable of handling any additional authorizations that the card issuer requires (i.e 3DSecure). With the Caligrafy integration of Stripe, you can get card payment up and ready in no time.
+
+1. Activate the payment in the `Controller` (Similarly to step 1 from the other technique)
+2. Create a payment intent from the inputs
+
 ```php
+use Caligrafy\Controller;
+
+class PaymentController extends Controller {
+    
+    public function index()
+    {
+        // Activate Stripe Payment
+        $this->activatePayment();
+        
+        // Create a payment intent from the posted information
+        $parameters = $this->request->parameters(); // fetches the inputs from the form
+        
+        // The payment intent takes at the very least an amount and a currency
+	$result = $this->payment->createPaymentIntent(1000, 'USD'); 
+	if ($result['action_success']) {
+		$intent = $result['data']->client_secret;
+	} else {
+		$intent = null;
+	}
+
+        // Return a clientSecret and the stripe publicKey to the view
+	return view('default/pages/payment', array('clientSecret' => $intent, 'publicKey' => $this->payment->getPublicKey()));
+    }
+}
+```
+3. Hand-off the payment intent to the view
+
+The controller needs to hand-off the payment to the view so that the Stripe client handles the entire payment flow. Caligrafy provides a payment page as an example `default/pages/payment.pug`. 
+
+2 parameters must be returned to that page: `clientSecret` from the intent and `publicKey` which is the stripe publishable key that can already be fetched from the payment attribute of the controller.
+
+```php
+   [...]
+   // Return a clientSecret and the stripe publicKey to the view
+   return view('default/pages/payment', array('clientSecret' => $intent, 'publicKey' => $this->payment->getPublicKey()));
+   [...]
+```
+
+**Don't forget to create routes to these controllers before testing**
+
+
+## Payment Methods
+This framework uses 2 different methods to execute payments through Stripe. 
+```php
+// Method 1: Using charges for cards without authorization flows
 public function createTransaction($amount, $currency, $card, $receipt_email = null, $metadata = null, $description = '')
+
+// Method 2: Using payment intents for all types of cards
+public function createPaymentIntent($amount, $currency, $metadata = array(), $receipt_email = null, $description = '')
+
 ```
 + **`$amount`:** This is the amount in *cents*
 + **`$currency`:** This is the currency string. For example `USD`
@@ -113,6 +167,8 @@ public function createTransaction($amount, $currency, $card, $receipt_email = nu
 + **`$receipt_email`:**  This is the customer's email. When defined an automatic email will be sent if the email settings in your stripe allow for sending receipts.
 + **`$metadata`:** This is an array that represents any additional metadata that you would want to append to the transaction
 + **`$description`:** This is a text description that can be appended to the transaction
+
+<br />
 
 # Cryptocurrency
 
