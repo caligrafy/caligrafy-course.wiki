@@ -225,7 +225,6 @@ public function createCheckout($amount = 1000, $currency = 'usd', $quantity = 1,
 + **`$paymentType`**: This is an array that represents the different payment types that the checkout flow needs to support
 + **`locale`**: Defines the locale for language and formats of the checkout flow
 + **`customer_email`**: Prepopulates the email of the customer in the checkout flow
-```
 
 <br />
 
