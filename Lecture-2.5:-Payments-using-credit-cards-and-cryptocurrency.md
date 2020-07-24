@@ -151,14 +151,66 @@ The controller needs to hand-off the payment to the view so that the Stripe clie
 **Don't forget to create routes to these controllers before testing**
 
 
+
+## Method 3: Checkout flow powered by Stripe
+The third method is plug and play and it allows you to start accepting different types of payments very quickly without the burden of developing it yourself. Stripe takes care of it all for you.
+
+1. Activate the payment in the `Controller` (Similarly to step 1 from the other technique)
+2. Create a checkout session
+
+```php
+use Caligrafy\Controller;
+
+class PaymentController extends Controller {
+    
+    public function index()
+    {
+        // Activate Stripe Payment
+	$this->activatePayment();
+			
+	// get the current url to bring back the customer to this page upon failure or success. If desired
+	$currentUrl = session('base').sanitizePath($_SERVER['REQUEST_URI']);
+			
+	$result = $this->payment->createCheckout(2000, 'usd', 1, array('name' => 'T-shirt'), $currentUrl, $currentUrl);
+	if ($result['action_success']) {
+		$sessionId = $result['data']->id;
+	} else {
+		$sessionId = null;
+	}
+			
+	// Pass the sessionId and the Stripe public key to the view
+	return view('default/pages/checkout', array('sessionId' => $sessionId, 'publicKey' => $this->payment->getPublicKey()));
+    }
+}
+```
+3. Hand-off the checkout session to the view
+
+The controller needs to hand-off the session to the view so that the Stripe client handles the entire payment flow. Caligrafy provides a payment page as an example `default/pages/checkout.pug`. 
+
+2 parameters must be returned to that page: `sessionId` from the intent and `publicKey` which is the stripe publishable key that can already be fetched from the payment attribute of the controller.
+
+```php
+   [...]
+   // Pass the sessionId and the Stripe public key to the view
+   return view('default/pages/checkout', array('sessionId' => $sessionId, 'publicKey' => $this->payment->getPublicKey()));
+   [...]
+```
+
+**Don't forget to create routes to these controllers before testing**
+
+
 ## Payment Methods
-This framework uses 2 different methods to execute payments through Stripe. 
+This framework uses 3 different methods to execute payments through Stripe. 
+
 ```php
 // Method 1: Using charges for cards without authorization flows
 public function createTransaction($amount, $currency, $card, $receipt_email = null, $metadata = null, $description = '')
 
 // Method 2: Using payment intents for all types of cards
 public function createPaymentIntent($amount, $currency, $metadata = array(), $receipt_email = null, $description = '')
+
+// Method 3: Using an integrated checkout session
+public function createCheckout($amount = 1000, $currency = 'usd', $quantity = 1, $productData = array(), $successUrl = '', $cancelUrl = '', $paymentType = ['card'])
 
 ```
 + **`$amount`:** This is the amount in *cents*
@@ -167,7 +219,12 @@ public function createPaymentIntent($amount, $currency, $metadata = array(), $re
 + **`$receipt_email`:**  This is the customer's email. When defined an automatic email will be sent if the email settings in your stripe allow for sending receipts.
 + **`$metadata`:** This is an array that represents any additional metadata that you would want to append to the transaction
 + **`$description`:** This is a text description that can be appended to the transaction
++ **`$productData`**: This is an array that represents any additional information about the product that needs to appear in the checkout process
++ **`$successUrl`**: This defines the url to redirect the checkout flow to upon successful completion
++ **`$cancelUrl`**: This defines the url to redirect the checkout flow to upon incompletion
++ **`$paymentType`**: This is an array that represents the different payment types that the checkout flow needs to support
 
+<br />
 <br />
 
 # Cryptocurrency
