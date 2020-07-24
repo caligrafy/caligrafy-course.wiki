@@ -210,7 +210,7 @@ public function createTransaction($amount, $currency, $card, $receipt_email = nu
 public function createPaymentIntent($amount, $currency, $metadata = array(), $receipt_email = null, $description = '')
 
 // Method 3: Using an integrated checkout session
-public function createCheckout($amount = 1000, $currency = 'usd', $quantity = 1, $productData = array(), $successUrl = '', $cancelUrl = '', $paymentType = ['card'])
+public function createCheckout($amount = 1000, $currency = 'usd', $quantity = 1, $productData = array(), $successUrl = '', $cancelUrl = '', $customerEmail = null, $locale = null, $paymentType = ['card'])
 
 ```
 + **`$amount`:** This is the amount in *cents*
@@ -223,8 +223,10 @@ public function createCheckout($amount = 1000, $currency = 'usd', $quantity = 1,
 + **`$successUrl`**: This defines the url to redirect the checkout flow to upon successful completion
 + **`$cancelUrl`**: This defines the url to redirect the checkout flow to upon incompletion
 + **`$paymentType`**: This is an array that represents the different payment types that the checkout flow needs to support
++ **`locale`**: Defines the locale for language and formats of the checkout flow
++ **`customer_email`**: Prepopulates the email of the customer in the checkout flow
+```
 
-<br />
 <br />
 
 # Cryptocurrency
