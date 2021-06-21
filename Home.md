@@ -1,5 +1,5 @@
 # Welcome to the Caligrafy Course
-![Caligrafy](https://caligrafy.com/public/images/resources/banner_white.png)
+![Caligrafy](http://caligrafy.com/public/images/resources/banner_white.png)
 
 Caligrafy is a new and modern MVC framework for PHP. In this course, you will learn how to build PHP/MySql web applications from the ground up. You will explore the powerful features of this framework such as Responsive Templates, easy database interfacing, social sharing, creating clean structured, easy authentication, easy credit card and cryptocurrency payments, easy search referencing and analytics.
 
