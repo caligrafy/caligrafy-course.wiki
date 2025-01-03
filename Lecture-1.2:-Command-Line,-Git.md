@@ -11,7 +11,7 @@ You can typically find it in /Users/ComputerName/Applications/Utilities/ or just
 ### Windows
 Windows systems include a lighter version of a bash shell called **Command Prompt** but it is very limited compared to the common bash shell. For Windows users, we will need to use a third-party application called **Cmder** that replicates the possibilities of a bash shell.
 
-[Download Cmder](https://cmder.net/)
+[Download Cmder](https://cmder.app/)
  
 In the video lecture, we will show some examples of what can be done in the Terminal.
 
